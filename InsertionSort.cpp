@@ -7,7 +7,7 @@ void InsertionSort(std::vector<int>& nums)
         int j = i - 1;
         while(j >= 0 && nums[j] > element) {
             nums[j + 1] = nums[j];
-            ++j;
+            --j;
         }
         nums[j + 1] = element;
     }
